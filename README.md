@@ -23,6 +23,7 @@
 
 | 번호 | 문제 | 풀이 키워드 | 코드 |
 | :---: | :--- | :--- | :---: |
+| 1844 | [게임 맵 최단거리](programmers/1844/README.md) | 너비 우선 탐색(BFS) · 큐 | [Python](programmers/1844/solution.py) |
 | 12906 | [같은 숫자는 싫어](programmers/12906/README.md) | 큐 | [Python](programmers/12906/solution.py) |
 | 12909 | [올바른 괄호](programmers/12909/README.md) | 스택 | [Python](programmers/12909/solution.py) |
 | 42576 | [완주하지 못한 선수](programmers/42576/README.md) | 해시 | [Python](programmers/42576/solution.py) |
