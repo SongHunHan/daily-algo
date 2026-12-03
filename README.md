@@ -35,6 +35,7 @@
 | 42862 | [체육복](programmers/42862/README.md) | 탐욕법 · 집합 | [Python](programmers/42862/solution.py) |
 | 43165 | [타겟 넘버](programmers/43165/README.md) | 깊이 우선 탐색(DFS) · 재귀 | [Python](programmers/43165/solution.py) |
 | 43238 | [입국심사](programmers/43238/README.md) | 이분 탐색 | [Python](programmers/43238/solution.py) |
+| 120802 | [두 수의 합 구하기](programmers/120802/README.md) | 기초 연산 · 덧셈 | [Python](programmers/120802/solution.py) |
 
 ---
 
