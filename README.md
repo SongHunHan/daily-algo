@@ -37,6 +37,7 @@
 | 43165 | [타겟 넘버](programmers/43165/README.md) | 깊이 우선 탐색(DFS) · 재귀 | [Python](programmers/43165/solution.py) |
 | 43238 | [입국심사](programmers/43238/README.md) | 이분 탐색 | [Python](programmers/43238/solution.py) |
 | 64061 | [크레인 인형뽑기 게임](programmers/64061/README.md) | 스택 · 시뮬레이션 | [Python](programmers/64061/solution.py) |
+| 92334 | [신고 결과 받기](programmers/92334/README.md) | 해시 · 집합 | [Python](programmers/92334/solution.py) |
 | 120802 | [두 수의 합 구하기](programmers/120802/README.md) | 기초 연산 · 덧셈 | [Python](programmers/120802/solution.py) |
 | 120803 | [두 수의 차 구하기](programmers/120803/README.md) | 기초 연산 · 뺄셈 | [Python](programmers/120803/solution.py) |
 
